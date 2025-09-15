@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/myProfile2/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vite + Vue</title>
+    <script>
+      const redirect = sessionStorage.redirect;
+      if (redirect) {
+        delete sessionStorage.redirect;
+        history.replaceState(null, null, '/myProfile2' + redirect);
+      }
+    </script>
+    <script type="module" crossorigin src="/myProfile2/js/index.1757928285735.js"></script>
+    <link rel="modulepreload" crossorigin href="/myProfile2/js/vendor.1757928285735.js">
+    <link rel="stylesheet" crossorigin href="/myProfile2/css/vendor.1757928285735.css">
+    <link rel="stylesheet" crossorigin href="/myProfile2/css/index.1757928285735.css">
+  </head>
+  <body>
+    <div id="app"></div>
+  </body>
+</html>

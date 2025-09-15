@@ -1,0 +1,1 @@
+import{_ as o}from"./index.1757928285735.js";import{b as r,o as t,d as n}from"./vendor.1757928285735.js";const s={},c={class:"container mt-5"};function a(i,e){return t(),r("div",c,[...e[0]||(e[0]=[n("h1",null,"ℹ️ Experience",-1),n("p",null,"這是關於頁面",-1)])])}const p=o(s,[["render",a]]);export{p as default};

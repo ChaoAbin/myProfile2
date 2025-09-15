@@ -1,0 +1,1 @@
+import{g as o,b as a,o as r,d as e,t as n,m as l}from"./vendor.1757928285735.js";const c={class:"container mt-5"},_={__name:"Detail",setup(i){const s=o().params.id;return(p,t)=>(r(),a("div",c,[t[0]||(t[0]=e("h1",null,"ℹ️ Projects Detail",-1)),e("p",null,"這是專案 ID："+n(l(s)),1)]))}};export{_ as default};
